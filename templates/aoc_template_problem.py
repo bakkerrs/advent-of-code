@@ -22,7 +22,7 @@ logger.addHandler(log_handler)
 # ---=== PROBLEM CODE BELOW ===---
 
 
-def parse_input(data_path: Path) -> list:
+def parse_input(data_path: Path) -> list[str]:
     """
     Reads and formats input.
     Should return the input data in a format where it is ready to be worked on.
@@ -31,12 +31,12 @@ def parse_input(data_path: Path) -> list:
         return [l.strip() for l in raw_input.readlines()]
 
 
-def part_1(input_data: list):
+def part_1(input_data: list[str]):
     """Solution code for Part 1. Should return the solution."""
     pass
 
 
-def part_2(input_data: list):
+def part_2(input_data: list[str]):
     """Solution code for Part 2. Should return the solution."""
     pass
 
